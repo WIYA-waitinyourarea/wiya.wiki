@@ -19,6 +19,22 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
 링크
 </td>
 </tr>
+<tr>
+<td>
+1주차
+</td>
+<td>
+링크
+</td>
+</tr>
+<tr>
+<td>
+2주차
+</td>
+<td>
+링크
+</td>
+</tr>
 </table>
 
 
