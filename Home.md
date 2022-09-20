@@ -4,25 +4,27 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
 
 ## 기획
 
-- [프로젝트 기획서](../project_plan)
-- [화면 기획서](../screen_plan)
-- [Feature List(backlog)](../feature_list)
-- [기술 스택](../tech_spec)
+- [프로젝트 기획서](./project_plan)
+- [화면 기획서](./screen_plan)
+- [Feature List(backlog)](./feature_list)
+- [기술 스택](./tech_spec)
 
 
 
 ## 개발
 
-* [디렉토리 구조](../directory)
-* [API 문서](../api)
-* [Object Storage](../object_storage)
+* [디렉토리 구조](./directory)
+* [API 문서](./api)
+* [Object Storage](./object_storage)
 
 
 
 ##  규칙
 
-* [Ground Rule](../ground_rule)
-* [Code Review](../code_review)
+* [Ground Rule](./ground_rule)
+* [Code Review](./code_review)
+* [Git-Commit-Rule](./git_commit_rule)
+* [branch 전략](./branch_strategy)
 
 
 
@@ -35,23 +37,23 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
   </tr>
   <tr>
   	<td>1주차(9/12~9/18)</td>
-    <td><a href="../1주차_sprint" style="text-decoration:none">🧭</a></td>
+    <td><a href="./1주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
   	<td>2주차(9/19~9/25)</td>
-    <td><a href="../2주차_sprint" style="text-decoration:none">🧭</a></td>
+    <td><a href="./2주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
   	<td>3주차(9/26~10/2)</td>
-    <td><a href="../3주차_sprint" style="text-decoration:none">🧭</a></td>
+    <td><a href="./3주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
   	<td>4주차(10/3~10/9)</td>
-    <td><a href="../4주차_sprint" style="text-decoration:none">🧭</a></td>
+    <td><a href="./4주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
   	<td>5주차(10/10~10/16)</td>
-    <td><a href="../5주차_sprint" style="text-decoration:none">🧭</a></td>
+    <td><a href="./5주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
 </table>
 
@@ -59,9 +61,9 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
 
 ## 토의
 
-* [데일리 스크럼](../daily_scrum)
-* [회의록](../meeting)
-* [회고](../retrospect)
+* [데일리 스크럼](./daily_scrum)
+* [회의록](./meeting)
+* [회고](./retrospect)
 
 ## 기술공유
 
