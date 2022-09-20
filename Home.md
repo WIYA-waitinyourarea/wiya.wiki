@@ -1,4 +1,4 @@
-🐶 WIYA
+# 🐶 WIYA
 
 WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, 장터 기능을 제공하는 서비스입니다.
 
