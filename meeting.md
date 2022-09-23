@@ -1,15 +1,26 @@
 <table>
+
 <tr>
-<td>회차</td>
-<td>날짜</td>
+<td>주차</td>
+<td>월</td>
+<td>화</td>
+<td>수</td>
+<td>목</td>
+<td>금</td>
+<td>토</td>
+<td>일</td>
 </tr>
+
+
 <tr>
-<td>1</td>
+<td>2주차</td>
+<td></td>
 <td><a href="./2022-09-20">2022/09/20</a></td>
-</tr>
-<tr>
-<td>2</td>
 <td><a href="./2022-09-21">2022/09/21</a></td>
+<td><a href="./2022-09-22">2022/09/22</a></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 
 
