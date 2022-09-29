@@ -1,4 +1,4 @@
-# 2주차 Sprint
+# 3주차 Sprint
 
 ## 개발
 
