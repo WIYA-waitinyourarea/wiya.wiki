@@ -36,11 +36,11 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
   	<td>링크</td>
   </tr>
   <tr>
-  	<td>1주차(9/12~9/18)</td>
+    <td>1주차(9/12~9/18)</td>
     <td><a href="./1주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
-  	<td>2주차(9/19~9/25)</td>
+    <td>2주차(9/19~9/25)</td>
     <td><a href="./2주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
@@ -48,12 +48,16 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
     <td><a href="./3주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
-  	<td>4주차(10/3~10/9)</td>
+    <td>4주차(10/3~10/9)</td>
     <td><a href="./4주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
   <tr>
-  	<td>5주차(10/10~10/16)</td>
+    <td>5주차(10/10~10/16)</td>
     <td><a href="./5주차_sprint" style="text-decoration:none">🧭</a></td>
+  </tr>
+  <tr>
+    <td>6주차(10/17~10/23)</td>
+    <td><a href="./6주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
 </table>
 
