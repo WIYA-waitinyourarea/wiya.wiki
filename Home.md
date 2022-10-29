@@ -59,6 +59,10 @@ WIYA(Wait In Your Area)는 동물 병원 줄서기 서비스 및 커뮤니티, �
     <td>6주차(10/17~10/23)</td>
     <td><a href="./6주차_sprint" style="text-decoration:none">🧭</a></td>
   </tr>
+  <tr>
+    <td>7주차(10/24~10/30)</td>
+    <td><a href="./7주차_sprint" style="text-decoration:none">🧭</a></td>
+  </tr>
 </table>
 
 
